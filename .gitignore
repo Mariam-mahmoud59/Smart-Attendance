@@ -1,8 +1,39 @@
-build/
+# Flutter and Dart
 .dart_tool/
-.idea/
-*.iml
-functions/node_modules/
-.firebase/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
 coverage/
+*.g.dart.bak
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android
+local.properties
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+*.jks
+*.keystore
+
+# JVM crash dumps (Gradle / Android Studio)
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+
+# Node
 node_modules/
+functions/node_modules/
+tracker-worker/node_modules/
+
+# Firebase
+.firebase/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,220 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 197132288 bytes for G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3551), pid=16368, tid=22624
+#
+# JRE version:  (17.0.16+12) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (17.0.16+12-LTS-247, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dorg.gradle.appname=gradlew org.gradle.wrapper.GradleWrapperMain -q -Ptarget-platform=android-arm64 -Ptarget=W:\Level 4\MobileApp\Assim2\classtrack\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuMzIuOA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZWRhZGE3YzU2ZQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049ZWYwY2QwMDA5MQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My44LjE= -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug
+
+Host: 12th Gen Intel(R) Core(TM) i3-1215U, 8 cores, 11G,  Windows 11 , 64 bit Build 26100 (10.0.26100.10068)
+Time: Thu Dec 17 23:41:10 2026 Egypt Standard Time elapsed time: 0.077595 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000016aff0f9630):  JavaThread "Unknown thread" [_thread_in_vm, id=22624, stack(0x0000003be0f00000,0x0000003be1000000)]
+
+Stack: [0x0000003be0f00000,0x0000003be1000000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x67a46a]
+V  [jvm.dll+0x7da77d]
+V  [jvm.dll+0x7dc0c3]
+V  [jvm.dll+0x7dc733]
+V  [jvm.dll+0x24523f]
+V  [jvm.dll+0x677499]
+V  [jvm.dll+0x66c122]
+V  [jvm.dll+0x302156]
+V  [jvm.dll+0x3096f6]
+V  [jvm.dll+0x35a04e]
+V  [jvm.dll+0x35a27f]
+V  [jvm.dll+0x2d9228]
+V  [jvm.dll+0x2da194]
+V  [jvm.dll+0x7acf61]
+V  [jvm.dll+0x3678b1]
+V  [jvm.dll+0x78bf39]
+V  [jvm.dll+0x3ecc6e]
+V  [jvm.dll+0x3ee8a1]
+C  [jli.dll+0x5297]
+C  [ucrtbase.dll+0x2cd30]
+C  [KERNEL32.DLL+0x2dda7]
+C  [ntdll.dll+0xc9c6c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffaac7e8a18, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x0000016aff151370 GCTaskThread "GC Thread#0" [stack: 0x0000003be1000000,0x0000003be1100000] [id=13484]
+  0x0000016aff17bb10 ConcurrentGCThread "G1 Main Marker" [stack: 0x0000003be1100000,0x0000003be1200000] [id=7552]
+  0x0000016aff17cbd0 ConcurrentGCThread "G1 Conc#0" [stack: 0x0000003be1200000,0x0000003be1300000] [id=7316]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffaac019d17]
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000016aff0f7540] Heap_lock - owner thread: 0x0000016aff0f9630
+
+Heap address: 0x0000000744c00000, size: 2996 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+Heap:
+ garbage-first heap   total 0K, used 0K [0x0000000744c00000, 0x0000000800000000)
+  region size 2048K, 0 young (0K), 0 survivors (0K)
+
+[error occurred during error reporting (printing heap information), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffaac403c09]
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Events (1 events):
+Event: 0.012 Loaded shared library C:\Program Files\Java\jdk-17\bin\java.dll
+
+
+Dynamic libraries:
+0x00007ff6c1800000 - 0x00007ff6c1810000 	C:\Program Files\Java\jdk-17\bin\java.exe
+0x00007ffb9f140000 - 0x00007ffb9f3ad000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffb9e650000 - 0x00007ffb9e71b000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffb9c660000 - 0x00007ffb9ca67000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffb9c450000 - 0x00007ffb9c59c000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffb68ee0000 - 0x00007ffb68ef9000 	C:\Program Files\Java\jdk-17\bin\jli.dll
+0x00007ffb9e820000 - 0x00007ffb9e8dc000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffb9e5a0000 - 0x00007ffb9e649000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffb689b0000 - 0x00007ffb689cb000 	C:\Program Files\Java\jdk-17\bin\VCRUNTIME140.dll
+0x00007ffb9eff0000 - 0x00007ffb9f098000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffb9e8e0000 - 0x00007ffb9e9f8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffb9e3b0000 - 0x00007ffb9e58f000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffb9cdf0000 - 0x00007ffb9ce17000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffb9ec90000 - 0x00007ffb9ecbb000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffb804f0000 - 0x00007ffb80781000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9818_none_3e071914e3359bdd\COMCTL32.dll
+0x00007ffb9c320000 - 0x00007ffb9c449000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffb9cb20000 - 0x00007ffb9cbc3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffb7d810000 - 0x00007ffb7d81b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffb9dc90000 - 0x00007ffb9dcc1000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffb80130000 - 0x00007ffb8013c000 	C:\Program Files\Java\jdk-17\bin\vcruntime140_1.dll
+0x00007ffb61570000 - 0x00007ffb615fe000 	C:\Program Files\Java\jdk-17\bin\msvcp140.dll
+0x00007ffaabd30000 - 0x00007ffaac911000 	C:\Program Files\Java\jdk-17\bin\server\jvm.dll
+0x00007ffb9ec70000 - 0x00007ffb9ec78000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffb89c40000 - 0x00007ffb89c4a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffb90590000 - 0x00007ffb905c6000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffb9ebe0000 - 0x00007ffb9ec60000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffb9b000000 - 0x00007ffb9b01b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffb7f600000 - 0x00007ffb7f60a000 	C:\Program Files\Java\jdk-17\bin\jimage.dll
+0x00007ffb99a60000 - 0x00007ffb99cac000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffb9d7e0000 - 0x00007ffb9db84000 	C:\WINDOWS\System32\combase.dll
+0x00007ffb9e250000 - 0x00007ffb9e32a000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffb93370000 - 0x00007ffb933ab000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffb9ca70000 - 0x00007ffb9cb1c000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffb68980000 - 0x00007ffb689a5000 	C:\Program Files\Java\jdk-17\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9818_none_3e071914e3359bdd;C:\Program Files\Java\jdk-17\bin\server
+
+VM Arguments:
+jvm_args: -Dorg.gradle.appname=gradlew 
+java_command: org.gradle.wrapper.GradleWrapperMain -q -Ptarget-platform=android-arm64 -Ptarget=W:\Level 4\MobileApp\Assim2\classtrack\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuMzIuOA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZWRhZGE3YzU2ZQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049ZWYwY2QwMDA5MQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My44LjE= -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug
+java_class_path (initial): W:\Level 4\MobileApp\Assim2\classtrack\android\\gradle\wrapper\gradle-wrapper.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 2097152                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 197132288                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 3141533696                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 2097152                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 3141533696                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk-17
+CLASSPATH=W:\Level 4\MobileApp\Assim2\classtrack\android\\gradle\wrapper\gradle-wrapper.jar
+PATH=C:\Program Files\Java\jdk-17\bin;C:\Program Files\Microsoft MPI\Bin\;C:\Windows\System32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;c:\windows\system32\tmpz64.exe;C:\Program Files\Java\jdk-17\bin;C:\Users\Mariam\AppData\Local\Pub\Cache\bin;C:\FLUTTER\Firebase\firebase-tools-instant-win.exe;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\cursor\resources\app\bin;C:\Program Files\CMake\bin;M:\FLUTTER\flutter_windows_3.24.3-stable\flutter\bin;;C:\Program Files\Docker\Docker\resources\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\nodejs\;C:\Users\Mariam\AppData\Local\Programs\Python\Launcher\;M:\FLUTTER\flutter_windows_3.38.6-stable\flutter\bin;C:\Program Files\Java\jdk-17\bin;C:\Android\cmdline-tools\latest\bin;C:\SDKs\dart-sdk\bin;C:\Users\Mariam\Downloads\android-studio-2024.1.2.12-windows\android-studio\bin;C:\Users\Mariam\AppData\Local\GitHubDesktop\bin;C:\Users\Mariam\AppData\Local\Microsoft\WindowsApps;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\bin;C:\Users\Mariam\AppData\Local\Android\Sdk\cmdline-tools\bin;C:\FLUTTER\gradle-7.6.1\bin;C:\Users\Mariam\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\Mariam\AppData\Local\Programs\Python\Python313;C:\Users\Mariam\AppData\Local\Programs\Python\Python313\Scripts;C:\Users\Mariam\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\PostgreSQL\17\bin;C:\Users\Mariam\AppData\Local\Android\Sdk\platform-tools;C:\MinGW\bin;C:\Users\Mariam\.dotnet\tools;C:\Users\Mariam\AppData\Local\Programs\Antigravity\bin;C:\Users\Mar
+USERNAME=Mariam
+LANG=en_US.UTF-8
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.10068)
+OS uptime: 0 days 1:07 hours
+Hyper-V role detected
+
+CPU: total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 154 stepping 4 microcode 0x436, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv
+
+Memory: 4k page, system-wide physical 11981M (909M free)
+TotalPageFile size 20173M (AvailPageFile size 148M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 60M, peak: 248M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (17.0.16+12-LTS-247) for windows-amd64 JRE (17.0.16+12-LTS-247), built on Jun 27 2025 10:11:42 by "mach5one" with MS VC++ 17.6 (VS2022)
+
+END.

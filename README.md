@@ -148,11 +148,9 @@ flutter test --coverage   # writes coverage/lcov.info
 
 | | |
 |---|---|
-| ![Teacher home](screenshots/teacher-home.png) | ![Start session](screenshots/start-session.png) |
-| Teacher home | Start a session |
-| ![Live dashboard](screenshots/live-dashboard.png) | ![Student punch in](screenshots/student-punch-in.png) |
-| Live dashboard | Student punch-in |
-| ![Quiz](screenshots/quiz.png) | ![Class report](screenshots/class-report.png) |
-| Quiz | Class report |
-
-Images live in `screenshots/` and use the file names above.
+| <img src="screenshots/teacher-home.png" width="300" alt="Teacher home"> | <img src="screenshots/start-session.png" width="300" alt="New session"> |
+| **Teacher home.** Class, student and session totals, then the class list. | **New session.** Allowed radius, the 2-minute window and the AI quiz draft. |
+| <img src="screenshots/live-dashboard.png" width="300" alt="Live dashboard"> | <img src="screenshots/student-punch-in.png" width="300" alt="Student punch-in"> |
+| **Live dashboard.** Countdown with present, rejected, absent and waiting, live. | **Student side.** Distance to the teacher and GPS accuracy before punching in. |
+| <img src="screenshots/quiz.png" width="300" alt="AI quiz draft"> | <img src="screenshots/class-report.png" width="300" alt="Class report"> |
+| **Quiz draft.** Five AI questions the teacher reviews and edits. | **Class report.** Present, rejected, absent and percentage per student. |
